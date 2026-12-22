@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dan O'Neal Power Washing | Raleigh, NC</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #060b16;
+            color: #f8fafc;
+        }
+        .glass-card {
+            background: rgba(15, 23, 42, 0.7);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(56, 189, 248, 0.16);
+        }
+        .glass-card:hover {
+            border-color: rgba(56, 189, 248, 0.45);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #38bdf8 0%, #60a5fa 50%, #e0f2fe 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .lightbox {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 6, 23, 0.94);
+            z-index: 100;
+            align-items: center;
+            justify-content: center;
+            padding: 1.5rem;
+            backdrop-filter: blur(8px);
+        }
+        .lightbox.active {
+            display: flex;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-sky-500 selection:text-slate-950">
+
+    <!-- Navbar -->
+    <header class="fixed top-0 w-full z-50 bg-[#060b16]/85 backdrop-blur-md border-b border-sky-500/15">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <a href="#" class="flex items-center gap-3 group">
+                <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-sky-400 to-blue-600 flex items-center justify-center text-slate-950 font-extrabold text-xl shadow-lg shadow-sky-500/20 group-hover:scale-105 transition">
+                    <i class="fa-solid fa-droplet"></i>
+                </div>
+                <div>
+                    <span class="font-extrabold text-lg sm:text-xl tracking-tight text-white block leading-none">DAN O'NEAL</span>
+                    <span class="text-[11px] font-bold text-sky-400 tracking-[0.2em] uppercase mt-0.5 block">Power Washing</span>
+                </div>
+            </a>
+
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-300">
+                <a href="#services" class="hover:text-sky-400 transition">Services</a>
+                <a href="#results" class="hover:text-sky-400 transition">Before & After</a>
+                <a href="#about" class="hover:text-sky-400 transition">Why Us</a>
+                <a href="#quote" class="hover:text-sky-400 transition">Free Quote</a>
+            </nav>
+
+            <div class="flex items-center gap-3">
+                <a href="tel:+19195237405" class="hidden sm:inline-flex items-center gap-2 text-sm font-bold text-slate-200 hover:text-sky-400 transition px-3 py-2">
+                    <i class="fa-solid fa-phone text-sky-400"></i> (919) 523-7405
+                </a>
+                <a href="#quote" class="bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold px-5 py-2.5 rounded-full text-sm transition shadow-lg shadow-sky-500/25">
+                    Free Estimate
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Bright, Crystal-Clear Muted Video -->
+    <section class="relative min-h-[96vh] flex items-center justify-center overflow-hidden pt-20">
+        <video autoplay loop muted playsinline class="absolute inset-0 w-full h-full object-cover brightness-105 contrast-105">
+            <source src="AQMouaqaQRQL0yQjKovdy1IeZ3zEU3tGNnCKjmvQG3jf5KV1dVimgQ8Y4uezVaMIMXJGMuqYUVCFLWVwsSRg9WKUmo1SsiE5IJ5zd5g_7mpfOA.mp4" type="video/mp4">
+        </video>
+        <!-- Very light overlay so the video stays bright, vivid, and clearly visible -->
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/45 via-slate-950/15 to-[#060b16]"></div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center">
+            <div class="inline-flex items-center gap-2.5 bg-slate-950/55 backdrop-blur-md border border-sky-300/40 rounded-full px-5 py-2 text-sky-200 text-xs sm:text-sm font-bold tracking-wide mb-6 shadow-xl">
+                <span class="flex text-yellow-400 text-xs gap-0.5">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                </span>
+                <span>447+ Five-Star Reviews • 15 Years in Business</span>
+            </div>
+
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-[1.08] drop-shadow-[0_4px_20px_rgba(0,0,0,0.65)] mb-6">
+                Raleigh's Trusted <br>
+                <span class="text-gradient">Exterior Cleaning</span> Experts
+            </h1>
+
+            <p class="text-base sm:text-xl text-white drop-shadow-[0_2px_12px_rgba(0,0,0,0.85)] max-w-2xl mx-auto mb-10 font-medium leading-relaxed">
+                Low-pressure house washing, driveway restoration, gutter cleaning & dryer vent care. Safe for your home, tough on grime.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#quote" class="w-full sm:w-auto bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold px-9 py-4 rounded-full text-base transition shadow-2xl shadow-sky-500/35 flex items-center justify-center gap-2">
+                    <span>Get a Free Estimate</span>
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </a>
+                <a href="tel:+19195237405" class="w-full sm:w-auto bg-slate-950/60 hover:bg-slate-900/80 backdrop-blur-md border border-white/30 text-white font-bold px-9 py-4 rounded-full text-base transition flex items-center justify-center gap-2 shadow-xl">
+                    <i class="fa-solid fa-phone text-sky-400"></i> (919) 523-7405
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Stats Strip -->
+    <section id="about" class="relative z-20 -mt-12 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl grid grid-cols-2 lg:grid-cols-4 gap-6 text-center">
+            <div class="p-2">
+                <div class="text-3xl sm:text-4xl font-extrabold text-sky-400">15+</div>
+                <div class="text-slate-300 text-xs sm:text-sm font-semibold mt-1">Years in Business</div>
+            </div>
+            <div class="p-2 border-l border-slate-700/60">
+                <div class="text-3xl sm:text-4xl font-extrabold text-sky-400">447+</div>
+                <div class="text-slate-300 text-xs sm:text-sm font-semibold mt-1">5-Star Google Reviews</div>
+            </div>
+            <div class="p-2 lg:border-l border-slate-700/60">
+                <div class="text-3xl sm:text-4xl font-extrabold text-white">100%</div>
+                <div class="text-slate-300 text-xs sm:text-sm font-semibold mt-1">Satisfaction Guaranteed</div>
+            </div>
+            <div class="p-2 border-l border-slate-700/60">
+                <div class="text-3xl sm:text-4xl font-extrabold text-white">Raleigh</div>
+                <div class="text-slate-300 text-xs sm:text-sm font-semibold mt-1">NC 27616 & Surrounding</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Truck / Special Section -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass-card rounded-3xl overflow-hidden grid grid-cols-1 lg:grid-cols-2 items-center">
+            <div class="h-72 sm:h-96 lg:h-full overflow-hidden cursor-pointer relative group" onclick="openLightbox('470204675_1075804224341305_6238025875199351864_n.jpg')">
+                <img src="470204675_1075804224341305_6238025875199351864_n.jpg" alt="Dan O'Neal Power Washing Truck" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950/60 to-transparent lg:hidden"></div>
+            </div>
+            <div class="p-8 sm:p-12 lg:p-14">
+                <span class="inline-block bg-sky-500/15 text-sky-400 border border-sky-400/30 text-xs font-extrabold uppercase tracking-widest px-3.5 py-1.5 rounded-full mb-4">
+                    Local & Reliable
+                </span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white leading-tight mb-4">
+                    Professional Equipment. Honest Pricing.
+                </h2>
+                <p class="text-slate-300 text-sm sm:text-base leading-relaxed mb-6">
+                    For 15 years, homeowners across Raleigh have trusted Dan O'Neal Power Washing to safely wash siding, brighten driveways, clear roofs and gutters, and restore decks—without high-pressure damage.
+                </p>
+                <ul class="space-y-3 mb-8 text-sm sm:text-base text-slate-200 font-medium">
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-sky-400"></i> Safe Low-Pressure Soft Washing</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-sky-400"></i> Fast, Free Estimates Straight to Your Email</li>
+                    <li class="flex items-center gap-3"><i class="fa-solid fa-circle-check text-sky-400"></i> Satisfaction Guaranteed on Every Job</li>
+                </ul>
+                <a href="#quote" class="inline-flex items-center gap-2 bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold px-7 py-3.5 rounded-full text-sm transition">
+                    Book Your Cleaning Today <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+            <span class="text-sky-400 font-bold text-xs sm:text-sm uppercase tracking-[0.2em]">Our Services</span>
+            <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Complete Exterior Care</h2>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="glass-card rounded-2xl p-7 transition hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-400 flex items-center justify-center text-2xl mb-5">
+                    <i class="fa-solid fa-house"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Low Pressure House Washing</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Gentle soft wash removes green algae, dirt, and mildew while protecting your siding and paint.</p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-7 transition hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-400 flex items-center justify-center text-2xl mb-5">
+                    <i class="fa-solid fa-road"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Driveway Cleaning</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Commercial surface cleaners lift years of oil, grime, and discoloration for a bright, even finish.</p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-7 transition hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-400 flex items-center justify-center text-2xl mb-5">
+                    <i class="fa-solid fa-cloud-rain"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Gutter & Roof Cleaning</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Full clearing of leaves, pine straw, and clogs from roofs and gutters to protect your foundation.</p>
+            </div>
+
+            <div class="glass-card rounded-2xl p-7 transition hover:-translate-y-1">
+                <div class="w-12 h-12 rounded-xl bg-sky-500/15 border border-sky-400/25 text-sky-400 flex items-center justify-center text-2xl mb-5">
+                    <i class="fa-solid fa-wind"></i>
+                </div>
+                <h3 class="text-xl font-bold text-white mb-2">Dryer Vent Cleaning</h3>
+                <p class="text-slate-400 text-sm leading-relaxed">Reduce fire hazards and keep your dryer running efficiently with thorough vent lint removal.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Before & After Projects -->
+    <section id="results" class="py-20 bg-slate-900/50 border-y border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-sky-400 font-bold text-xs sm:text-sm uppercase tracking-[0.2em]">Real Transformations</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Before & After Results</h2>
+                <p class="text-slate-400 text-sm mt-2">Real projects completed in Raleigh, NC. Click any image to zoom in.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+                <!-- Project 1: Wood Deck -->
+                <div class="glass-card rounded-3xl p-5">
+                    <div class="flex items-center justify-between mb-3 px-1">
+                        <h3 class="font-bold text-white text-lg">Wood Deck Restoration</h3>
+                        <span class="text-xs font-bold text-sky-400 bg-sky-500/15 px-3 py-1 rounded-full">Before & After</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('943670125_1683683566886698_5441224433026349978_n.jpg')">
+                            <img src="943670125_1683683566886698_5441224433026349978_n.jpg" alt="Wood Deck Before" class="w-full h-56 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-slate-950/85 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">BEFORE / DURING</span>
+                        </div>
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('938191267_1683683573553364_1707447397132976005_n.jpg')">
+                            <img src="938191267_1683683573553364_1707447397132976005_n.jpg" alt="Wood Deck After" class="w-full h-56 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-sky-500 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded-md">AFTER</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Roof Debris -->
+                <div class="glass-card rounded-3xl p-5">
+                    <div class="flex items-center justify-between mb-3 px-1">
+                        <h3 class="font-bold text-white text-lg">Roof Leaf & Debris Removal</h3>
+                        <span class="text-xs font-bold text-sky-400 bg-sky-500/15 px-3 py-1 rounded-full">Before & After</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('864869526_1628854642369591_9003325020036848377_n.jpg')">
+                            <img src="864869526_1628854642369591_9003325020036848377_n.jpg" alt="Roof Before" class="w-full h-56 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-slate-950/85 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">BEFORE</span>
+                        </div>
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('861974451_1628854632369592_1328709936997601817_n.jpg')">
+                            <img src="861974451_1628854632369592_1328709936997601817_n.jpg" alt="Roof After" class="w-full h-56 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-sky-500 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded-md">AFTER</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: House Siding Wash -->
+                <div class="glass-card rounded-3xl p-5">
+                    <div class="flex items-center justify-between mb-3 px-1">
+                        <h3 class="font-bold text-white text-lg">Low-Pressure House Washing</h3>
+                        <span class="text-xs font-bold text-sky-400 bg-sky-500/15 px-3 py-1 rounded-full">Before & After</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('932671975_1903911861056418_5792787823251576576_n.jpg')">
+                            <img src="932671975_1903911861056418_5792787823251576576_n.jpg" alt="House Siding Before" class="w-full h-56 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-slate-950/85 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">BEFORE</span>
+                        </div>
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('939671559_1022254764292796_5733642342067523635_n.jpg')">
+                            <img src="939671559_1022254764292796_5733642342067523635_n.jpg" alt="House Siding After" class="w-full h-56 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-sky-500 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded-md">AFTER</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Driveway Cleaning -->
+                <div class="glass-card rounded-3xl p-5">
+                    <div class="flex items-center justify-between mb-3 px-1">
+                        <h3 class="font-bold text-white text-lg">Concrete Driveway Cleaning</h3>
+                        <span class="text-xs font-bold text-sky-400 bg-sky-500/15 px-3 py-1 rounded-full">Before & After</span>
+                    </div>
+                    <div class="grid grid-cols-2 gap-3">
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('938549015_1549618527019662_1715309988859284976_n.jpg')">
+                            <img src="938549015_1549618527019662_1715309988859284976_n.jpg" alt="Driveway Before" class="w-full h-56 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-slate-950/85 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">BEFORE</span>
+                        </div>
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('933424446_906721329200049_292777384602877401_n.jpg')">
+                            <img src="933424446_906721329200049_292777384602877401_n.jpg" alt="Driveway After" class="w-full h-56 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-sky-500 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded-md">AFTER</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Gutter Cleaning (Full Width) -->
+                <div class="glass-card rounded-3xl p-5 md:col-span-2">
+                    <div class="flex items-center justify-between mb-3 px-1">
+                        <h3 class="font-bold text-white text-lg">Full Gutter Cleanout</h3>
+                        <span class="text-xs font-bold text-sky-400 bg-sky-500/15 px-3 py-1 rounded-full">Before & After</span>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('934797980_2231077244423966_3853846606418508652_n.jpg')">
+                            <img src="934797980_2231077244423966_3853846606418508652_n.jpg" alt="Gutters Before" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-slate-950/85 text-white text-[11px] font-bold px-2.5 py-1 rounded-md">BEFORE</span>
+                        </div>
+                        <div class="relative rounded-2xl overflow-hidden cursor-pointer group" onclick="openLightbox('921896065_1862956391519185_2335203753465863668_n.jpg')">
+                            <img src="921896065_1862956391519185_2335203753465863668_n.jpg" alt="Gutters After" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
+                            <span class="absolute bottom-2.5 left-2.5 bg-sky-500 text-slate-950 text-[11px] font-extrabold px-2.5 py-1 rounded-md">AFTER</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Free Estimate Form -->
+    <section id="quote" class="py-24 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="glass-card rounded-3xl p-8 sm:p-12 shadow-2xl border-sky-500/30">
+            <div class="text-center mb-10">
+                <span class="text-sky-400 font-bold text-xs uppercase tracking-[0.2em]">Fast Response</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Request Your Free Estimate</h2>
+                <p class="text-slate-300 mt-2 text-sm sm:text-base">Fill out the quick form below and we'll get back to you with a quote.</p>
+            </div>
+            <form action="mailto:danonealpowerwashing@outlook.com" method="POST" enctype="text/plain" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-300 mb-2">Full Name</label>
+                        <input type="text" name="Name" required placeholder="John Doe" class="w-full bg-slate-950/80 border border-slate-700 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-semibold text-slate-300 mb-2">Phone Number</label>
+                        <input type="tel" name="Phone" required placeholder="(919) 555-0199" class="w-full bg-slate-950/80 border border-slate-700 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition">
+                    </div>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-300 mb-2">Service Needed</label>
+                    <select name="Service" class="w-full bg-slate-950/80 border border-slate-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-sky-400 transition">
+                        <option>Low Pressure House Washing</option>
+                        <option>Driveway Cleaning</option>
+                        <option>Gutter / Roof Debris Cleaning</option>
+                        <option>Wood Deck Restoration</option>
+                        <option>Dryer Vent Cleaning</option>
+                        <option>Multiple Services</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-sm font-semibold text-slate-300 mb-2">Property Address / Notes</label>
+                    <textarea name="Details" rows="3" placeholder="Tell us a bit about your project..." class="w-full bg-slate-950/80 border border-slate-700 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-sky-400 transition"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-sky-500 hover:bg-sky-400 text-slate-950 font-extrabold py-4 rounded-xl text-base transition shadow-xl shadow-sky-500/25">
+                    Send Free Estimate Request
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#03060d] border-t border-slate-800/80 py-12 text-center text-slate-400 text-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="font-extrabold text-white text-xl tracking-tight mb-2">DAN O'NEAL POWER WASHING</p>
+            <p class="text-slate-300 font-medium">3828 Chokecherry Ln, Raleigh, NC 27616</p>
+            <p class="mt-2">
+                <a href="tel:+19195237405" class="hover:text-sky-400 transition font-semibold">(919) 523-7405</a>
+                <span class="mx-2 text-slate-600">•</span>
+                <a href="mailto:danonealpowerwashing@outlook.com" class="hover:text-sky-400 transition font-semibold">danonealpowerwashing@outlook.com</a>
+            </p>
+            <p class="mt-6 text-xs text-slate-600">&copy; 2026 Dan O'Neal Power Washing. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <button class="absolute top-6 right-6 text-white text-3xl hover:text-sky-400 transition"><i class="fa-solid fa-xmark"></i></button>
+        <img id="lightbox-img" src="" alt="Full preview" class="max-w-full max-h-[90vh] rounded-2xl shadow-2xl border border-slate-700">
+    </div>
+
+    <script>
+        function openLightbox(src) {
+            document.getElementById('lightbox-img').src = src;
+            document.getElementById('lightbox').classList.add('active');
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+    </script>
+</body>
+</html>
